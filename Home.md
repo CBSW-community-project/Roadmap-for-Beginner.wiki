@@ -65,5 +65,5 @@
 ---
 
 ### 참고 자료
-https://overcome-the-limits.tistory.com/6 <br/>
-http://blog.hwahae.co.kr/all/tech/tech-tech/9507/
+* [ ] https://overcome-the-limits.tistory.com/6 <br/>
+* [ ] http://blog.hwahae.co.kr/all/tech/tech-tech/9507/
